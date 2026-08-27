@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduNena - Learn Today, Build Your Future</title>
+  <link rel="stylesheet" href="css/style.css">
+<base target="_blank">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">📚</div>
+        EduNena
+      </a>
+      
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="subjects.html" class="nav-link">Subjects</a>
+        <a href="lessons.html" class="nav-link">Lessons</a>
+        <a href="quizzes.html" class="nav-link">Quizzes</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">Login</a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🎓 New courses available</div>
+        <h1 class="hero-title">Learn Today, <span>Build Your Future</span></h1>
+        <p class="hero-desc">
+          EduNena provides world-class education with interactive lessons, engaging quizzes, and personalized learning paths for students everywhere.
+        </p>
+        <div class="hero-buttons">
+          <a href="lessons.html" class="btn btn-primary">Start Learning →</a>
+          <a href="about.html" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="15000">0</div>
+            <div class="hero-stat-label">Students</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="500">0</div>
+            <div class="hero-stat-label">Lessons</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="50">0</div>
+            <div class="hero-stat-label">Expert Teachers</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=500&fit=crop" alt="Students learning">
+        <div class="hero-floating hero-floating-1">
+          <span style="font-size: 1.5rem;">⭐</span>
+          <div>
+            <div style="font-weight: 700;">4.9 Rating</div>
+            <div style="font-size: 0.75rem; color: var(--text-light);">From 2,000+ reviews</div>
+          </div>
+        </div>
+        <div class="hero-floating hero-floating-2">
+          <span style="font-size: 1.5rem;">🎯</span>
+          <div>
+            <div style="font-weight: 700;">95% Success</div>
+            <div style="font-size: 0.75rem; color: var(--text-light);">Student pass rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Subjects -->
+  <section class="section" style="background: var(--bg-alt);">
+    <div class="container">
+      <h2 class="section-title reveal">Popular Subjects</h2>
+      <p class="section-subtitle reveal">Explore our wide range of subjects designed to help you excel academically.</p>
+      
+      <div class="subjects-grid">
+        <div class="subject-card reveal">
+          <div class="subject-icon">📐</div>
+          <h3 class="subject-name">Mathematics</h3>
+          <p class="subject-desc">From algebra to calculus, master mathematical concepts with ease.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+        <div class="subject-card reveal">
+          <div class="subject-icon">🔬</div>
+          <h3 class="subject-name">Science</h3>
+          <p class="subject-desc">Discover biology, chemistry, and physics through interactive lessons.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+        <div class="subject-card reveal">
+          <div class="subject-icon">📚</div>
+          <h3 class="subject-name">English</h3>
+          <p class="subject-desc">Improve grammar, vocabulary, and creative writing skills.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+        <div class="subject-card reveal">
+          <div class="subject-icon">💻</div>
+          <h3 class="subject-name">ICT</h3>
+          <p class="subject-desc">Learn programming, web development, and computer fundamentals.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+        <div class="subject-card reveal">
+          <div class="subject-icon">🏛️</div>
+          <h3 class="subject-name">History</h3>
+          <p class="subject-desc">Journey through time and understand our world's past.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+        <div class="subject-card reveal">
+          <div class="subject-icon">🌍</div>
+          <h3 class="subject-name">Geography</h3>
+          <p class="subject-desc">Explore continents, climates, and cultures around the globe.</p>
+          <a href="lessons.html" class="btn btn-outline btn-sm">Explore →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Lessons -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Lessons</h2>
+      <p class="section-subtitle reveal">Hand-picked lessons to get you started on your learning journey.</p>
+      
+      <div class="lessons-grid">
+        <div class="lesson-card reveal">
+          <div class="lesson-image">📐</div>
+          <div class="lesson-content">
+            <div class="lesson-meta">
+              <span class="badge badge-beginner">Beginner</span>
+              <span style="color: var(--text-light); font-size: 0.875rem;">Mathematics</span>
+            </div>
+            <h3 class="lesson-title">Introduction to Algebra</h3>
+            <p class="lesson-desc">Learn the basics of algebraic expressions and equations.</p>
+            <div class="lesson-footer">
+              <span class="lesson-duration">⏱️ 45 min</span>
+              <a href="lessons.html" class="btn btn-primary btn-sm">Start Lesson</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-card reveal">
+          <div class="lesson-image">💻</div>
+          <div class="lesson-content">
+            <div class="lesson-meta">
+              <span class="badge badge-beginner">Beginner</span>
+              <span style="color: var(--text-light); font-size: 0.875rem;">ICT</span>
+            </div>
+            <h3 class="lesson-title">Python Programming Basics</h3>
+            <p class="lesson-desc">Start your coding journey with Python programming.</p>
+            <div class="lesson-footer">
+              <span class="lesson-duration">⏱️ 60 min</span>
+              <a href="lessons.html" class="btn btn-primary btn-sm">Start Lesson</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-card reveal">
+          <div class="lesson-image">🔬</div>
+          <div class="lesson-content">
+            <div class="lesson-meta">
+              <span class="badge badge-intermediate">Intermediate</span>
+              <span style="color: var(--text-light); font-size: 0.875rem;">Science</span>
+            </div>
+            <h3 class="lesson-title">Cell Biology Fundamentals</h3>
+            <p class="lesson-desc">Explore the structure and function of cells.</p>
+            <div class="lesson-footer">
+              <span class="lesson-duration">⏱️ 50 min</span>
+              <a href="lessons.html" class="btn btn-primary btn-sm">Start Lesson</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="lessons.html" class="btn btn-outline">View All Lessons →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose EduNena -->
+  <section class="section" style="background: var(--bg-alt);">
+    <div class="container">
+      <h2 class="section-title reveal">Why Choose EduNena?</h2>
+      <p class="section-subtitle reveal">We provide the best learning experience with modern tools and expert guidance.</p>
+      
+      <div class="subjects-grid">
+        <div class="card reveal" style="text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🎯</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px;">Personalized Learning</h3>
+          <p style="color: var(--text-light);">Adaptive learning paths tailored to your pace and style.</p>
+        </div>
+        <div class="card reveal" style="text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">👨‍🏫</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px;">Expert Teachers</h3>
+          <p style="color: var(--text-light);">Learn from qualified educators with years of experience.</p>
+        </div>
+        <div class="card reveal" style="text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">📊</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px;">Track Progress</h3>
+          <p style="color: var(--text-light);">Monitor your growth with detailed analytics and reports.</p>
+        </div>
+        <div class="card reveal" style="text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🎮</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px;">Interactive Quizzes</h3>
+          <p style="color: var(--text-light);">Test your knowledge with fun and engaging quizzes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What Students Say</h2>
+      <p class="section-subtitle reveal">Join thousands of satisfied learners who have transformed their education.</p>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">EduNena completely changed how I approach studying. The interactive lessons make complex topics so much easier to understand!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SK</div>
+            <div>
+              <div class="testimonial-name">Sarah Kim</div>
+              <div class="testimonial-role">Grade 10 Student</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">The quiz system is fantastic! I can test my knowledge immediately after each lesson, which really helps reinforce what I have learned.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JM</div>
+            <div>
+              <div class="testimonial-name">James Miller</div>
+              <div class="testimonial-role">High School Senior</div>
+            </
